@@ -1,0 +1,8 @@
+# Node modules
+node_modules/
+
+# IDE files
+.idea/
+
+# NPM & lock files (if using one, keep only needed)
+package-lock.json
